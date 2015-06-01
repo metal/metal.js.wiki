@@ -1,5 +1,3 @@
-# Using a metal.js component from Bower
-
 There are now more libraries and frameworks available for front-end development than ever before. It’s not uncommon to have five or more of these libraries involved in a single project. But keeping track of all these libraries and making sure they’re up-to-date can be tricky. TEnter Bower, a package manager that makes it easy to manage all your application’s front-end dependencies.
 
 In this guide you are going to learn how to get up and running with Bower. You’ll start by installing the Bower command-line utility and then go on to learn about the various commands that are available for managing metal components.
