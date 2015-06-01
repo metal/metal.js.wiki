@@ -86,6 +86,6 @@ Metal components are written in ES6 (a.k.a ECMAScript 2015), so you can also use
 
 ## Next steps
 
-Now that you know how to import a metal component, let's see how to compile and use it in your application.
+Now that you know how to import a metal component, let's see how to transpile and use it in your application.
 
 **[↪ Using a metal component](https://github.com/liferay/metal.js/wiki/Using-a-metal-component)**
