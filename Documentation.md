@@ -7,13 +7,13 @@
 
 ###### Guides
 
+* [Alias](https://github.com/liferay/metal.js#alias)
 * [Attributes](https://github.com/liferay/metal.js#attribute)
 * [Components](https://github.com/liferay/metal.js#soycomponent)
 * [Soy Components](https://github.com/liferay/metal.js#soycomponent)
 * [Nested Components](https://github.com/liferay/metal.js#nested-components)
 * [Inline Events](https://github.com/liferay/metal.js#inline-events)
 * [Decorate](https://github.com/liferay/metal.js#decorate)
-* [Alias](https://github.com/liferay/metal.js#alias)
 * [Tools](https://github.com/liferay/metal.js#tools)
 
 ###### API
