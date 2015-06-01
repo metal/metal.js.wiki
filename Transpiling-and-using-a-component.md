@@ -26,7 +26,7 @@ This will import all our gulp tasks and set the source file to `main.js`. Other 
 
 ## Building a component
 
-Finally, by running a single command-line, we can transpile our ES6 code to ES5, bundle all modules into a single file and publish it to a global variable.
+Finally, by running a single command-line, we can transpile our ES6 code to ES5, bundle all modules into a single file and publish it to global variables.
 
 ```
 gulp build:globals
