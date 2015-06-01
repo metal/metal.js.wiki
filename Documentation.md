@@ -1,6 +1,6 @@
 ## Getting Started
 
-* Importing a component from Bower
+* Importing a third-party component
 * Using a third-party component
 * Creating your own component
 * Testing a component
