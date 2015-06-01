@@ -70,16 +70,16 @@ You can change this destination using the configuration options in a `.bowerrc` 
 
 ## Importing a component
 
-With the code already available, you can use `metal-position` by just importing the desired module. In our example let's create a `main.js` file and fill it with:
+With the code already available, let's create a `main.js` file that will import the `metal-position` module.
 
 ```
 import position from 'bower:metal-position/src/position';
 ```
 
-This means that you can now call any function from that module.
+This means that you can now call any function from that module, in this example we'll get the viewport height.
 
 ```
-position.getClientHeight();
+position.getClientHeight(window);
 ```
 
 Metal components are written in ES6 (a.k.a ECMAScript 2015), so you can also use ES6 on your code like we did on the example. Since ES6 isn't fully implemented on browsers yet though, either a polyfill or a build process is necessary before using Metal on a website.
