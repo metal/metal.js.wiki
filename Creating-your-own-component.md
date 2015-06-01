@@ -1,1 +1,1 @@
-TODO
+> This is a continuation from **[Importing a third party component](https://github.com/liferay/metal.js/wiki/Importing-a-third-party-component)**. Make sure you understand those concepts before jumping into this.
