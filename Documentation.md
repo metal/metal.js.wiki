@@ -1,11 +1,11 @@
-## Getting Started
+###### Getting Started
 
 * Importing a third-party component
 * Using a third-party component
 * Creating your own component
 * Testing a component
 
-## Guides
+###### Guides
 
 * Attributes
 * Components
@@ -14,7 +14,7 @@
 * Inline Events
 * Decorate
 
-## API
+###### API
 
 * `Attribute`
 * `Component`
