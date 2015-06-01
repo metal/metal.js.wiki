@@ -41,3 +41,9 @@ gulp watch:globals
 Both commands will generate a `build` folder containing a `metal.js` file.
 
 Load that file in your HTML and have fun!
+
+## Next steps
+
+Now that you know how to transpile and use a metal component, let's learn how to create your own.
+
+**[↪ Creating your own component](https://github.com/liferay/metal.js/wiki/Creating-your-own-component)**
