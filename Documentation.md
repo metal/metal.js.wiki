@@ -1,9 +1,9 @@
 ###### Get Started
 
 * [Importing a third party component](https://github.com/liferay/metal.js/wiki/Importing-a-third-party-component)
-* Using a third-party component
-* Creating your own component
-* Testing a component
+* [Compiling and using a component](https://github.com/liferay/metal.js/wiki/Compiling-and-using-a-component)
+* [Creating your own component](https://github.com/liferay/metal.js/wiki/Creating-your-own-component)
+* [Testing a component](https://github.com/liferay/metal.js/wiki/Testing-your-component)
 
 ###### Guides
 
