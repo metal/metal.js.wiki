@@ -68,7 +68,7 @@ Installed packages will be placed in a `bower_components` directory. This is cre
 	
 You can change this destination using the configuration options in a `.bowerrc` file.
 
-With the code already available, you can use `metal-position` by just importing the desired module on your js file, for example:
+With the code already available, you can use `metal-position` by just importing the desired module, in our example let's create a `main.js` file and fill it with:
 
 ```
 import position from 'bower:metal-position/src/position';
