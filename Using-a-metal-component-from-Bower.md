@@ -1,12 +1,12 @@
-There are now more libraries and frameworks available for front-end development than ever before. It’s not uncommon to have five or more of these libraries involved in a single project. But keeping track of all these libraries and making sure they’re up-to-date can be tricky. TEnter Bower, a package manager that makes it easy to manage all your application’s front-end dependencies.
+There are now more libraries and frameworks available for front-end development than ever before. It's not uncommon to have five or more of these libraries involved in a single project. But keeping track of all these libraries and making sure they're up-to-date can be tricky. To solve this we can use Bower, a package manager that makes it easy to manage all your application's front-end dependencies.
 
-In this guide you are going to learn how to get up and running with Bower. You’ll start by installing the Bower command-line utility and then go on to learn about the various commands that are available for managing metal components.
+In this guide you are going to learn how to get up and running with Bower. You'll start by installing the Bower command-line utility and then go on to learn about the various commands that are available for managing metal components.
 
 Lets get started!
 
 ## Installing Bower
 
-Bower can be installed using npm, the Node package manager. If you don’t already have npm installed, head over to the Node.js website and download the relevant copy of Node.js for your system. The npm program is included with the install of Node.js.
+Bower can be installed using npm, the Node package manager. If you don't already have npm installed, head over to the Node.js website and download the relevant copy of Node.js for your system. The npm program is included with the install of Node.js.
 
 Once you have npm installed, open up your terminal and enter the following command:
 
