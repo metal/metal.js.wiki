@@ -57,7 +57,7 @@ bower install <package>
 In this example, we're going to install the `metal-position` component.
 
 ```
-bower search metal-position
+bower install metal-position
 ```
 
 Installed packages will be placed in a `bower_components` directory. This is created in the folder which the bower program was executed. 
@@ -68,8 +68,6 @@ Installed packages will be placed in a `bower_components` directory. This is cre
 	
 You can change this destination using the configuration options in a `.bowerrc` file.
 
-## Importing a component
-
 With the code already available, you can use `metal-position` by just importing the desired module on your js file, for example:
 
 ```
@@ -77,3 +75,7 @@ import position from 'bower:metal-position/src/position';
 ```
 
 Metal components are written in ES6 (a.k.a ECMAScript 2015), so you can also use ES6 on your code like we did on the example. Since ES6 isn't fully implemented on browsers yet though, either a polyfill or a build process is necessary before using Metal on a website.
+
+## Next steps
+
+Now that you know how to import a metal component from Bower, let's see how to build and use it in your application.
