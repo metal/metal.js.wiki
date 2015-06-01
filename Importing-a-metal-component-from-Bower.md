@@ -78,4 +78,4 @@ Metal components are written in ES6 (a.k.a ECMAScript 2015), so you can also use
 
 ## Next steps
 
-Now that you know how to import a metal component from Bower, let's see how to build and use it in your application.
+Now that you know how to import a metal component, let's see how to build and use it in your application.
