@@ -15,9 +15,3 @@
 * [Inline Events](https://github.com/liferay/metal.js#inline-events)
 * [Decorate](https://github.com/liferay/metal.js#decorate)
 * [Tools](https://github.com/liferay/metal.js#tools)
-
-###### API
-
-* `Attribute`
-* `Component`
-* `SoyComponent`
