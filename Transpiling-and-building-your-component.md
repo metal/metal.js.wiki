@@ -1,4 +1,4 @@
-> This is a continuation from the **[Transpiling and building your component](https://github.com/liferay/metal.js/wiki/Transpiling-and-building-your-component)** guide. Make sure you understand those concepts before jumping into this.
+> This is a continuation from the **[Creating your own component](https://github.com/liferay/metal.js/wiki/Creating-your-own-component)** guide. Make sure you understand those concepts before jumping into this.
 
 As we mentioned before, Metal.js components are written in ES6, which means that we need a transpiling process before using it on a website.
 
