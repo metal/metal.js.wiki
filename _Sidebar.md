@@ -1,4 +1,4 @@
-###### Intro
+Intro
 
 * [Creating your own component](https://github.com/liferay/metal.js/wiki/Creating-your-own-component)
 * [Transpiling and building your component](https://github.com/liferay/metal.js/wiki/Transpiling-and-building-your-component)
