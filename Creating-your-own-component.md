@@ -115,6 +115,9 @@ Finally, to render an instance of MyComponent, just call `render`, passing any a
 new MyComponent({headerContent: 'My Header'}).render(parentElement);
 ```
 
+## Build task
+Since Metal.js components are written in ES6, you'll need some kind of transpiler to use it on a real browser. When creating a component through **generator-metal** though you'll also have access to build tasks capable of doing that for you, using the build format you choose during the generator's prompts. To use it just run `gulp build`. The built files will be located at the `build` folder. To test them, a good idea is to implement a demo in the generated `demo/index.html` file. It already takes care of including the files you need, so you just need to use your component and check that it works.
+
 ## Next steps
 
 Now that you know how to create your own components, let's learn how to import and use third-party components on your code.
