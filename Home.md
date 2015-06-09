@@ -1,4 +1,4 @@
-###### Get Started
+###### Intro
 
 * [Importing a third party component](https://github.com/liferay/metal.js/wiki/Importing-a-third-party-component)
 * [Transpiling and using a component](https://github.com/liferay/metal.js/wiki/Transpiling-and-using-a-component)
