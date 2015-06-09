@@ -1,4 +1,6 @@
-There are many different ways to create a new component using Metal.js. This guide will explain one of these ways, that besides being simple will provide the developer with many helpful utilities, like build and test tools, out of the box.
+There are many different ways to create a new component using Metal.js. You can use **SoyComponent**, or extend directly from **Component**, or even build your own component abstraction on top of those and use it instead. You can build the ES6 code using babel, traceur or any other transpiler. You can test using karma, jasmine or any other test framework, and can use any directory structure for your project. To sum it up, you can customize everything to your own needs. The world is your oyster.
+
+This guide will focus on a quick and easy way to get started with Metal.js, using **SoyComponent** as the component base class and **generator-metal** for the project structure and workflow.
 
 ## Dependencies
 
