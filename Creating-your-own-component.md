@@ -44,7 +44,7 @@ Building your component is now just a matter of adding code to the correct files
 * `test/MyComponent.js` - Test cases
 * `demos/index.js` - Demo
 
-## Using SoyComponent
+## SoyComponent
 
 Now we can actually start to code our new component. We'll be using the **SoyComponent** class, which enables you to easily separate business logic from rendering logic, as it provides an integration with [soy templates](http://developers.google.com/closure/templates).
 
