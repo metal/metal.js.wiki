@@ -8,7 +8,7 @@ This guide will focus on a quick and easy way to get started with Metal.js, usin
 * For build tooling, you'll need [Node.js](https://nodejs.org/download/) v0.10 or newer.
 * For Soy templates compilation, you'll need Java SDK v1.7 or newer.
 
-## Creating project directory
+## Creating the project structure
 
 We've built a [Yeoman generator](https://www.npmjs.com/package/generator-metal) for creating the initial project structure together with some useful dependencies. To use it:
 
@@ -17,7 +17,7 @@ We've built a [Yeoman generator](https://www.npmjs.com/package/generator-metal) 
 3. Answer the generator prompts
 4. Wait for the generator to finish fetching dependencies
 
-In the end you'll get a project structure that is similar to this:
+So, for example, let's say you've decided to name your component **MyComponent**. After those steps you'll get a directory tree similar to this:
 
 ```
 ├── README.md
@@ -46,9 +46,9 @@ Building your component is now just a matter of adding code to the correct files
 
 ## Using SoyComponent
 
-This section will explain how to build rich widgets on Metal.js, by taking advantage of the **SoyComponent** class. By using SoyComponent, you'll be able to easily separate business logic from rendering logic, as it provides an integration with [soy templates](http://developers.google.com/closure/templates).
+Now we can actually start to code our new component. We'll be using the **SoyComponent** class, which enables you to easily separate business logic from rendering logic, as it provides an integration with [soy templates](http://developers.google.com/closure/templates).
 
-So, for example, let's say we want to create a component called **MyComponent**, that has a body and a footer with content. The JavaScript file (`src/MyComponent.js`) would look like this:
+So, for example, let's say that **MyComponent** should have a body and a footer with content. The JavaScript file (`src/MyComponent.js`) would look like this:
 
 ```js
 import ComponentRegister from '../bower_components/metal/src/component/ComponentRegister';
@@ -75,7 +75,36 @@ ComponentRegister.register('MyComponent', MyComponent);
 
 This file just defines a class named MyComponent, makes it extend from SoyComponent, imports the compiled soy templates and defines two attributes. Note that html strings need to be properly sanitized, otherwise they will be escaped by default before rendering.
 
-Now we just need a soy file for MyComponent rendering logic. It would look like this:
+## Attributes
+
+But what are attributes? They're basically a way to better define and control your component's state.
+
+If you're familiar with [YUI](http://yuilibrary.com/), you may recognize this feature and notice that it's very similar to how attributes are defined there. You basically just need to list all attributes you'll be using on the ATTRS static variable, and provide their configuration options, like initial value and validator. For a list of all valid options, take a look at Attribute's [docs](https://github.com/metal/metal.js/blob/master/src/attribute/Attribute.js#L45).
+
+Your component's constructor can receive a configuration object with initial values to use for its attributes. You can access or change an object's attributes in the same way you'd access or change any object property.
+
+```js
+var comp = new MyComponent({bodyContent: 'foo'});
+console.log(comp.bodyContent); // Prints 'foo'
+
+comp.bodyContent = 'bar';
+console.log(comp.bodyContent); // Prints 'bar'
+```
+
+You can also track attribute value changes by listening to the appropriate event.
+
+```js
+comp.on('bodyContentChanged', function(event) {
+	// event.prevVal has the previous value.
+	// event.newVal has the new value.
+});
+```
+
+To see all features of the **Attribute class** (which **SoyComponent** extends), take a look at its [unit tests](https://github.com/metal/metal.js/blob/master/test/src/attribute/Attribute.js).
+
+## Soy
+
+Now we just need a soy file for MyComponent's rendering logic. It would look like this:
 
 ```
 {namespace Templates.MyComponent}
@@ -117,11 +146,8 @@ Finally, to render an instance of MyComponent, just call `render`, passing any a
 new MyComponent({headerContent: 'My Header'}).render(parentElement);
 ```
 
-## Build task
-Since Metal.js components are written in ES6, you'll need some kind of transpiler to use it on a real browser. When creating a component through **generator-metal** though you'll also have access to build tasks capable of doing that for you, using the build format you choose during the generator's prompts. To use it just run `gulp build`. The built files will be located at the `build` folder. To test them, a good idea is to implement a demo in the generated `demo/index.html` file. It already takes care of including the files you need, so you just need to use your component and check that it works.
-
 ## Next steps
 
-Now that you know how to create your own components, let's learn how to import and use third-party components on your code.
+Now that you know how to create your own components, let's learn how to transpile the ES6 code and build its modules to a desired format.
 
-**[↪ Importing a third-party component](https://github.com/metal/metal.js/wiki/Importing-a-third-party-component)**
+**[↪ Transpiling and building your component](http://github.com/metal/metal.js/wiki/Transpiling-and-building-your-component)**
