@@ -44,10 +44,10 @@ This handles only the css part of the build task. It's automatically called by `
 This handles just the transpiling of ES6 modules to the globals format, meaning that all exported modules are exposed as global variables. This is the default value of the `mainBuildJsTasks` option, and so is the run called by `gulp build` if the option is not set to something else.
 
 ### `gulp build:amd`
-This handles just the transpiling of ES6 modules to the AMD format. It can be automatically called by `gulp build` if the `mainBuildJsTasks` option is set to it.
+This handles just the transpiling of ES6 modules to the [AMD](http://requirejs.org/docs/whyamd.html) format. It can be automatically called by `gulp build` if the `mainBuildJsTasks` option is set to it.
 
 ### `gulp build:jquery`
-This handles just the transpiling of ES6 modules to jquery plugins. It can be automatically called by `gulp build` if the `mainBuildJsTasks` option is set to it.
+This handles just the transpiling of ES6 modules to [jQuery plugins](https://learn.jquery.com/plugins). It can be automatically called by `gulp build` if the `mainBuildJsTasks` option is set to it.
 
 ## Next steps
 
