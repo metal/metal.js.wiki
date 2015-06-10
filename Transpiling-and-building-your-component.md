@@ -1,47 +1,56 @@
+> This is a continuation from the **[Creating your own component](https://github.com/metal/metal.js/wiki/Creating-your-own-component)** guide. Make sure you follow those concepts before jumping into this.
+
 As we mentioned before, Metal.js components are written in ES6, which means that we need a transpiling process before using it on a website.
+If you've followed the previous guide on how to create a component though, you'll already have access to multiple [gulp](http://gulpjs.com/) tasks that enable you to achieve this. Those tasks are added to your project by [gulp-metal](https://www.npmjs.com/package/gulp-metal), which is automatically included by **generator-metal**. **gulp-metal** provides tasks for many different purposes, but this guide will focus on the tasks related to building your project.
 
-## Installing build tools
-
-Fortunately, Metal.js comes together with a set of gulp tasks designed to help you develop with it. To use them, you'll need to install Metal.js through npm first.
-
-```
-npm install gulp metaljs
-```
-
-These packages will be placed in a `node_modules` directory, which are created in the folder which the npm command was executed.
-
-## Configuring build process
-
-Now, let's create a `gulpfile.js` and fill it with some configurations.
+## Tasks
+To run **gulp-metal** tasks you'll need to have **gulp** installed first. Just run:
 
 ```
-require('metaljs')({
-    buildSrc: 'main.js'
+[sudo] npm i -g gulp
+```
+
+To run a task, just call gulp with the task name. To run a task named **foo** for example you'd just need to do:
+
+```
+gulp foo
+```
+
+All tasks can be configured by going to the generated file called `gulpfile.js` on your project and passing different options to the `metal.registerTasks` function. The main build tasks and their options will be explained in more details below.
+
+### `gulp build`
+This will transpile your source code and build it to the format of your choice. If you created your project through **generator-metal**, then this will be automatically configured to build to the format that was selected during the generator prompts.
+
+You can still change the format you want to use after the project already exists though, you just need to pass the names of the build tasks you want to use as default to the `mainBuildJsTasks` option on your `gulpfile.js`. For example, if you wanted to start using the amd format you can do it like this:
+
+```js
+metal.registerTasks({
+  ... // Other options
+  mainBuildJsTasks: ['build:amd']
 });
 ```
+Besides transpiling ES6, the build task also handles soy and sass compilation for you. Built files are outputted to the `build` folder.
 
-This will import all our gulp tasks and set the source file to `main.js`. Other configuration options are available for this command, check the [full list here](https://github.com/liferay/metal.js#gulp-buildglobals).
+### `gulp watch`
+After running this task, any change you make to a js, soy or css file will trigger the build task automatically, so you don't have to keep doing this manually by yourself.
 
-## Building a component
+### `gulp soy`
+This handles only the soy compilation part of the build task. It's automatically called by `gulp build`.
 
-Finally, by running a single command-line, we can transpile our ES6 code to ES5, bundle all modules into a single file and publish it to global variables.
+### `gulp css`
+This handles only the css part of the build task. It's automatically called by `gulp build`.
 
-```
-gulp build:globals
-```
+### `gulp build:globals`
+This handles just the transpiling of ES6 modules to the globals format, meaning that all exported modules are exposed as global variables. This is the default value of the `mainBuildJsTasks` option, and so is the run called by `gulp build` if the option is not set to something else.
 
-For a faster development cycle, you can also watch for changes on the source files.
+### `gulp build:amd`
+This handles just the transpiling of ES6 modules to the AMD format. It can be automatically called by `gulp build` if the `mainBuildJsTasks` option is set to it.
 
-```
-gulp watch:globals
-```
-
-Both commands will generate a `build` folder containing a `metal.js` file.
-
-Load that file in your HTML and have fun!
+### `gulp build:jquery`
+This handles just the transpiling of ES6 modules to jquery plugins. It can be automatically called by `gulp build` if the `mainBuildJsTasks` option is set to it.
 
 ## Next steps
 
-Now that you know how to transpile and use a metal component, let's learn how to create your own.
+Now that you know how to transpile and use a metal component, let's learn how to import a third-party component.
 
-**[↪ Creating your own component](https://github.com/liferay/metal.js/wiki/Creating-your-own-component)**
+**[↪ Importing a third party component](https://github.com/metal/metal.js/wiki/Importing-a-third-party-component)**
