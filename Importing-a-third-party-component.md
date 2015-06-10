@@ -87,9 +87,3 @@ console.log(viewportHeight);
 ```
 
 Metal components are written in ES6 (a.k.a ECMAScript 2015), so you can also use ES6 on your code like we did on the example. Since ES6 isn't fully implemented on browsers yet though, either a polyfill or a build process is necessary before using Metal on a website.
-
-## Next steps
-
-Now that you know how to import a metal component, let's see how to transpile and use it in your application.
-
-**[↪ Using a metal component](https://github.com/liferay/metal.js/wiki/Transpiling-and-using-a-component)**
