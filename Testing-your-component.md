@@ -18,3 +18,9 @@ The same as `gulp test`, but instead of running the tests only once it watches f
 
 ## `gulp test:browsers`
 The same as `gulp test`, but overrides the **browsers** configuration of **karma.config.js** to run on all these instead: Chrome, Firefox, Safari, IE9 - Win7, IE10 - Win7, IE11 - Win7. Note that you have to install the appropriate karma browser launchers for this task to work properly.
+
+## Next steps
+
+Now that you know how to create, build and test your own component, let's learn how to import a third-party component.
+
+**[↪ Importing a third party component](https://github.com/metal/metal.js/wiki/Importing-a-third-party-component)**
