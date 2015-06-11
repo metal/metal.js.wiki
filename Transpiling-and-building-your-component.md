@@ -3,7 +3,7 @@
 As we mentioned before, Metal.js components are written in ES6, which means that we need a transpiling process before using it on a website.
 If you've followed the previous guide on how to create a component though, you'll already have access to multiple [gulp](http://gulpjs.com/) tasks that enable you to achieve this. Those tasks are added to your project by [gulp-metal](https://www.npmjs.com/package/gulp-metal), which is automatically included by **generator-metal**. **gulp-metal** provides tasks for many different purposes, but this guide will focus on the tasks related to building your project.
 
-## Tasks
+## gulp-metal
 To run **gulp-metal** tasks you'll need to have **gulp** installed first. Just run:
 
 ```
@@ -17,6 +17,8 @@ gulp foo
 ```
 
 All tasks can be configured by going to the generated file called `gulpfile.js` on your project and passing different options to the `metal.registerTasks` function. The main build tasks and their options will be explained in more details below.
+
+## Build Tasks
 
 ### `gulp build`
 This will transpile your source code and build it to the format of your choice. If you created your project through **generator-metal**, then this will be automatically configured to build to the format that was selected during the generator prompts.
