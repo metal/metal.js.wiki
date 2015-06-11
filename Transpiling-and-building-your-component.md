@@ -53,6 +53,6 @@ This handles just the transpiling of ES6 modules to [jQuery plugins](https://lea
 
 ## Next steps
 
-Now that you know how to transpile and use a metal component, let's learn how to import a third-party component.
+Now that you know how to transpile and use a metal component, let's learn how to test it.
 
-**[↪ Importing a third party component](https://github.com/metal/metal.js/wiki/Importing-a-third-party-component)**
+**[↪ Testing your component](https://github.com/metal/metal.js/wiki/Testing-your-component)**
