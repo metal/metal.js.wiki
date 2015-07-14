@@ -4,14 +4,14 @@ This can already be done with SoyComponent. For example, let's say we have the M
 
 ```
 {template .footer}
-	{delcall Button}
+	{call Templates.Button.content}
 		{param id: 'ok' /}
 		{param label: 'Ok' /}
-	{/delcall}
-	{delcall Button}
+	{/call}
+	{call Templates.Button.content}
 		{param id: 'cancel' /}
 		{param label: 'Cancel' /}
-	{/delcall}
+	{/call}
 {/template}
 ```
 
