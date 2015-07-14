@@ -4,7 +4,7 @@ By using SoyComponent, for example, you can add inline listeners like this:
 
 ```
 {template .button}
-	<button data-onclick="handleClick"></button>
+	<button id="{$id}-button" data-onclick="handleClick"></button>
 {/template}
 ```
 
