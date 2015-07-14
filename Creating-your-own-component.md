@@ -111,26 +111,36 @@ Now we just need a soy file for MyComponent's rendering logic. It would look lik
 
 /**
  * This renders the component's whole content.
+ * @param elementClasses
+ * @param id
  */
 {template .content}
-	{delcall MyComponent.body data="all" /}
-	{delcall MyComponent.footer data="all" /}
+  <div id="{$id}" class="{$elementClasses}">
+    {call .body data="all" /}
+    {call .footer data="all" /}
+  </div>
 {/template}
 
 /**
  * This renders the body part of the component.
  * @param bodyContent
+ * @param id
  */
 {template .body}
-	<p>{$bodyContent}</p>
+  <div id="{$id}-body">
+    <p>{$bodyContent}</p>
+  </div>
 {/template}
 
 /**
  * This renders the footer part of the component.
  * @param footerContent
+ * @param id
  */
 {template .footer}
-	<footer>{$footerContent}</footer>
+  <div id="{$id}-footer">
+    <footer>{$footerContent}</footer>
+  </div>
 {/template}
 ```
 
