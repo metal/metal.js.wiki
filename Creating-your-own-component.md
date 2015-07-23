@@ -113,36 +113,26 @@ Now we just need a soy file for MyComponent's rendering logic. It would look lik
 
 /**
  * This renders the component's whole content.
- * @param elementClasses
- * @param id
  */
 {template .content}
-  <div id="{$id}" class="{$elementClasses}">
-    {call .body data="all" /}
-    {call .footer data="all" /}
-  </div>
+  {call .body data="all" /}
+  {call .footer data="all" /}
 {/template}
 
 /**
  * This renders the body part of the component.
  * @param bodyContent
- * @param id
  */
 {template .body}
-  <div id="{$id}-body">
-    <p>{$bodyContent}</p>
-  </div>
+  <p>{$bodyContent}</p>
 {/template}
 
 /**
  * This renders the footer part of the component.
  * @param footerContent
- * @param id
  */
 {template .footer}
-  <div id="{$id}-footer">
-    <footer>{$footerContent}</footer>
-  </div>
+  <footer>{$footerContent}</footer>
 {/template}
 ```
 
@@ -151,6 +141,8 @@ Looking at that you can see that it's just a basic soy file that defines some te
 Note that, on the soy file, we have divided the main template into subtemplates, one for the body content and one for the footer. This is not necessary, but can be really helpful, as SoyComponent will handle these as special parts of the widget, automatically rerendering them when one of the attributes listed as params of a template changes. In MyComponent's case this means that whenever the value of the `bodyContent` attribute is changed, the `body` template will be called, and that part of the widget will be updated, even though there is no JavaScript code on MyComponent to handle this logic. The same goes for the `footerContent` attribute and the `footer` template.
 
 SoyComponent's logic for updating the component's contents automatically is very smart, so it won't cause a rerender unless it's necessary. So if a change causes a template to be called again, but the resulting HTML from the template is the same that was rendered for the last time, it will be ignored. This is done by compressing and caching the hash code of a template's results when it's called, and later using it to compare with new results to decide if a new content should be rendered or not.
+
+It's also important to know that each of the parts of your component that are defined by templates will be automatically wrapped in another element when rendered. These wrapper elements are used by Metal.js to quickly find the parts of the component that need to be updated when attributes change. If you need your templates to render correctly on their own though (through Java for example), or if you want to customize this wrapper element, you can overwrite it in your template. For more details and instructions on how to do this, visit the section about [overwriting template elements](http://github.com/metal/metal.js/wiki/Overwriting-template-elements).
 
 Finally, to render an instance of MyComponent, just call `render`, passing any attribute values that you want to initialize:
 
