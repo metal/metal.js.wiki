@@ -75,6 +75,8 @@ ComponentRegister.register('MyComponent', MyComponent);
 
 This file just defines a class named MyComponent, makes it extend from SoyComponent, imports the compiled soy templates and defines two attributes. Note that html strings need to be properly sanitized, otherwise they will be escaped by default before rendering.
 
+For a cleaner way of importing third-party dependencies like Metal.js, take a look at the [Alias](http://github.com/metal/metal.js/wiki/Alias) guide.
+
 ## Attributes
 
 But what are attributes? They're basically a way to better define and control your component's state.
