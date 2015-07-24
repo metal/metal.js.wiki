@@ -1,1 +1,1 @@
-Use the sidebar on your right to navigate and learn more about [Metal.js](http://metaljs.com).
+Documentation can be found at [metaljs.com/docs](http://metaljs.com/docs/).
