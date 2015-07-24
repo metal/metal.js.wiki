@@ -51,9 +51,9 @@ Now we can actually start to code our new component. We'll be using the **SoyCom
 So, for example, let's say that **MyComponent** should have a body and a footer with content. The JavaScript file (`src/MyComponent.js`) would look like this:
 
 ```js
-import ComponentRegister from '../bower_components/metal/src/component/ComponentRegister';
+import ComponentRegistry from '../bower_components/metal/src/component/ComponentRegistry';
 import SoyComponent from '../bower_components/metal/src/soy/SoyComponent';
-import from './MyComponent.soy';
+import './MyComponent.soy';
 
 class MyComponent extends SoyComponent {
 	constructor(opt_config) {
@@ -70,7 +70,7 @@ MyComponent.ATTRS = {
 	}
 };
 
-ComponentRegister.register('MyComponent', MyComponent);
+ComponentRegistry.register('MyComponent', MyComponent);
 ```
 
 This file just defines a class named MyComponent, makes it extend from SoyComponent, imports the compiled soy templates and defines two attributes. Note that html strings need to be properly sanitized, otherwise they will be escaped by default before rendering.
